@@ -12,6 +12,8 @@ In your project, run:
 pip install yalies --upgrade
 ```
 
+Generate a V2 API key [here](https://next.yalies.io/api).
+
 All breaking changes described below still apply. In particular, take note of the changes to `page` and the removal of some response fields.
 
 ## I am using the `yalies` NPM/NodeJS package
@@ -19,6 +21,8 @@ In your project, run:
 ```bash
 npm install yalies@latest
 ```
+
+Generate a V2 API key [here](https://next.yalies.io/api).
 
 All breaking changes described below still apply. In particular, take note of the changes to `page` and the removal of some response fields.
 
@@ -33,6 +37,12 @@ https://api.yalies.io/v2/
 
 ### How to migrate
 Change all instances of `https://yalies.io/api/` to `https://api.yalies.io/v2/`.
+
+## API Keys
+V1 API keys will not work in the V2 API. You can generate a V2 API key [here](https://next.yalies.io/api).
+
+### How to migrate
+Generate a V2 API key, and replace all instances of your V1 API key with the new one.
 
 ## Removed fields on `/people`
 The following fields have been removed from the response JSON of the `/people` endpoint:
