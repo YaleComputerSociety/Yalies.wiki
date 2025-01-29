@@ -10,7 +10,7 @@ In order to verify your identity, you must generate an API key. An API key is li
 
 You should never expose your API keys to the client. For example, if you are making a website that uses the Yalies API, do not have your client-side Javascript call the Yalies API directly, because then any user could look through your source code and extract your API key. You should have a server act as a middleman—the client sends a request to your server, which sends a request to the Yalies API, which gets forwarded back to your client.
 
-To generate your API key, visit `https://next.yalies.io/api`. Enter a description of your project and generate your API key. Copy down the random string that's shown to you—you will only be able to view it once!
+To generate your API key, visit [this page](https://next.yalies.io/api) and sign in. Enter a description of your project and generate your API key. Copy down the random string that's shown to you—you will only be able to view it once!
 
 Now, with every request, you can supply your API key.
 
