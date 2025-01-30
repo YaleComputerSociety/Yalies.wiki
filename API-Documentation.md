@@ -15,7 +15,12 @@ To generate your API key, visit [this page](https://next.yalies.io/api) and sign
 Now, with every request, you can supply your API key.
 
 ## The basic request
-The Yalies API is a RESTful JSON API. You can send your first request right from your Unix terminal:
+The Yalies API is a RESTful JSON API. The base URL for all requests is:
+```
+https://api.yalies.io/v2/
+```
+
+You can send your first request right from your Unix terminal:
 ```bash
 curl \
 	-XPOST \
