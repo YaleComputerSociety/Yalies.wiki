@@ -20,6 +20,8 @@ The Yalies API is a RESTful JSON API. The base URL for all requests is:
 https://api.yalies.io/v2/
 ```
 
+> You _must_ use the `https` protocol. If a request is made over unencrypted HTTP, your API key will be immediately revoked for security purposes.
+
 You can send your first request right from your Unix terminal:
 ```bash
 curl \
